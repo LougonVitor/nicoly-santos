@@ -32,6 +32,16 @@ This is the official front-end repository for **Nicoly Santos**, featuring a vis
 
 ---
 
+## Demo
+
+![Home](docs/images/home.jpg)
+
+| Initiatives | Mobile |
+| --- | --- |
+| ![Initiatives](docs/images/initiatives.jpg) | <img src="docs/images/mobile.jpg" alt="Mobile" width="280" /> |
+
+---
+
 ## WebSite deployed
 
 > _[Nicoly Santos](https://nicolysantos.com)_
